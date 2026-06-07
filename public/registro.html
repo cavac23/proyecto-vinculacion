@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Registro de Estudiantes</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="icon" href="img/Logo2_ITQ.png">
+  <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+  <nav class="menu">
+    <a href="index.html">Inicio</a>
+    <a href="registro.html">Registro</a>
+    <a href="login.html">Iniciar Sesión</a>
+  </nav>
+
+  <main class="contenedor">
+    <section class="tarjeta registro">
+      <h2>Forma parte de nuestra comunidad ITQ</h2>
+      <p>Elige tu rol</p>
+
+      <!-- Selección de rol -->
+      <label for="rol">Selecciona tu rol:</label>
+      <select id="rol" required>
+        <option value="">-- Selecciona --</option>
+        <option value="estudiante">Estudiante</option>
+        <option value="instructor">Instructor</option>
+      </select>
+
+      <!-- Formulario Estudiante -->
+      <form id="form-estudiante" style="display:none;">
+        <label>Nombre</label>
+        <input type="text" id="nombreEst" required>
+
+        <label>Apellido</label>
+        <input type="text" id="apellidoEst" required>
+
+        <label>Correo electrónico</label>
+        <input type="email" id="correoEst" required>
+
+        <label>Contraseña</label>
+        <input type="password" id="contrasenaEst" required>
+
+        <button type="submit" class="boton">Registrar Estudiante</button>
+      </form>
+
+      <!-- Formulario Instructor -->
+      <form id="form-instructor" style="display:none;">
+        <label>Nombre</label>
+        <input type="text" id="nombreInst" required>
+
+        <label>Apellido</label>
+        <input type="text" id="apellidoInst" required>
+
+        <label>Correo electrónico</label>
+        <input type="email" id="correoInst" required>
+
+        <label>Contraseña</label>
+        <input type="password" id="contrasenaInst" required>
+
+        <button type="submit" class="boton">Registrar Instructor</button>
+      </form>
+
+      <!-- Mensajes -->
+      <p id="mensaje"></p>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>

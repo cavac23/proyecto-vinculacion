@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Inicio de sesión</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="icon" href="img/Logo2_ITQ.png">
+  <link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+  <nav class="menu">
+    <a href="index.html">Inicio</a>
+    <a href="registro.html">Registro</a>
+    <a href="login.html">Login</a>
+  </nav>
+
+  <main class="contenedor">
+    <section class="tarjeta formulario">
+      <h2>Inicio de sesión</h2>
+      <form id="formLogin">
+        <label>Correo electrónico</label>
+        <input type="email" id="correoLogin" required>
+
+        <label>Contraseña</label>
+        <input type="password" id="contrasenaLogin" required>
+
+        <button type="submit">Ingresar</button>
+      </form>
+      <p id="mensaje"></p>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
